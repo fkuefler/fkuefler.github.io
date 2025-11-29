@@ -1,0 +1,5 @@
+title: Francis' Portfolio
+description: Coming Soon.
+theme: jekyll-theme-minimal 
+plugins:
+  - jekyll-seo-tag
